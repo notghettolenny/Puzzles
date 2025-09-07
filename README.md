@@ -8,8 +8,6 @@ It can generate-
 - Cryptograms
 - Word scrambles
 
-A live version of this code runs at [https://mike42.me/words/](https://mike42.me/words/).
-
 ## Installation
 
 PHP versions from 5.6 up are supported. Simply generate the stylesheets and scripts, then copy the application to your PHP-enabled webserver:
